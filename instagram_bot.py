@@ -23,7 +23,7 @@ MONITORED_GROUPS_FILE = "monitored_groups.json"
 ADMINS_FILE = "admin_ids.json"
 
 # OWNER USERNAMES - Admin accounts who can use commands
-OWNER_USERNAMES = ["@sir.bhosdi"]
+OWNER_USERNAMES = ["@030gw"]
 
 def load_admins():
     """Load admin usernames from file"""
