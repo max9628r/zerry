@@ -23,7 +23,7 @@ MONITORED_GROUPS_FILE = "monitored_groups.json"
 ADMINS_FILE = "admin_ids.json"
 
 # OWNER USERNAMES - Admin accounts who can use commands
-OWNER_USERNAMES = ["@they_knows_aman"]
+OWNER_USERNAMES = ["@sir.bhosdi"]
 
 def load_admins():
     """Load admin usernames from file"""
@@ -124,7 +124,7 @@ group_chat_active = {}  # Track if chat mode is on per group
 PROXY_URL = os.getenv("PROXY_URL", "")  # Optional proxy for IP rotation
 
 ACCOUNTS = [
-    {"username": "aman_papa_ka_gulaam", "password": "AMAN00786"},  # Bot 1 - Your main account
+    {"username": "1101l11", "password": "vi0kyy96100"},  # Bot 1 - Your main account
     {"username": "#username here", "password": "#password here"},  # Bot 2 - Add your account username and password
     {"username": "#username here", "password": "#password here"},  # Bot 3 - Add your account username and password
     {"username": "#username here", "password": "#password here"},  # Bot 4 - Add your account username and password
